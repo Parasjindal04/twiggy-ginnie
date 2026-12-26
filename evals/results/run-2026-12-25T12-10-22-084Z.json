@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-12-25T12:10:22.084Z",
+  "runId": "2026-12-25T12-10-22-084Z",
+  "agentUrl": "http://localhost:3000",
+  "options": {
+    "limit": 1,
+    "intentIds": null,
+    "verbose": true,
+    "cleanup": false
+  },
+  "dbVerified": true,
+  "provider": "groq",
+  "model": "unknown",
+  "totalIntents": 1,
+  "passed": 0,
+  "failed": 1,
+  "runtimeErrors": 1,
+  "taskSuccessRate": "0.0%",
+  "constraintViolations": 0,
+  "avgToolCalls": 0,
+  "avgLatencyMs": 2625,
+  "p95LatencyMs": 2625,
+  "totalInputTokens": 0,
+  "totalOutputTokens": 0,
+  "estimatedCostUsd": 0,
+  "outcomes": [
+    {
+      "id": 1,
+      "city": "Bengaluru",
+      "diet": "veg",
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "userId": "2cad964f-506c-41c2-ae5d-4c9e31aa40a9",
+      "passed": false,
+      "violations": [
+        "runtime_error"
+      ],
+      "dbOrdersCount": 0,
+      "dbCartItemsCount": 0,
+      "dbCartTotal": 0,
+      "toolCallCount": 0,
+      "toolCalls": [],
+      "transcript": {
+        "user": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+        "assistant": ""
+      },
+      "latencyMs": 2625,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "error": "fetch failed"
+    }
+  ]
+}

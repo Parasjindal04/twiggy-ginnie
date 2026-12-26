@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.next/
+*.log
+data/*.zip
+test-output.txt
+.env.local

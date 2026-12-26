@@ -1,0 +1,24 @@
+{
+  "name": "twiggy-ginnie",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "evals"
+  ],
+  "scripts": {
+    "build": "npm run build -w @twiggy/shared && npm run build -w @twiggy/api && npm run build -w @twiggy/web && npm run build -w @twiggy/evals",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "seed": "npm run seed -w @twiggy/api",
+    "db:push": "npm run db:push -w @twiggy/api",
+    "dev:api": "npm run dev -w @twiggy/api",
+    "dev:web": "npm run dev -w @twiggy/web",
+    "eval": "tsx evals/run.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

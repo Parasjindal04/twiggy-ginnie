@@ -1,0 +1,100 @@
+{
+  "timestamp": "2026-12-25T11:55:31.462Z",
+  "runId": "2026-12-25T11-55-31-462Z",
+  "agentUrl": "http://localhost:3000",
+  "options": {
+    "limit": 3,
+    "intentIds": null,
+    "verbose": true,
+    "cleanup": false
+  },
+  "dbVerified": true,
+  "provider": "groq",
+  "model": "unknown",
+  "totalIntents": 3,
+  "passed": 0,
+  "failed": 3,
+  "runtimeErrors": 3,
+  "taskSuccessRate": "0.0%",
+  "constraintViolations": 0,
+  "avgToolCalls": 0,
+  "avgLatencyMs": 1990,
+  "p95LatencyMs": 4653,
+  "totalInputTokens": 0,
+  "totalOutputTokens": 0,
+  "estimatedCostUsd": 0,
+  "outcomes": [
+    {
+      "id": 1,
+      "city": "Bengaluru",
+      "diet": "veg",
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "userId": "076240d6-3b67-4200-8f9a-82ddd54b50ba",
+      "passed": false,
+      "violations": [
+        "runtime_error"
+      ],
+      "dbOrdersCount": 0,
+      "dbCartItemsCount": 0,
+      "dbCartTotal": 0,
+      "toolCallCount": 0,
+      "toolCalls": [],
+      "transcript": {
+        "user": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+        "assistant": ""
+      },
+      "latencyMs": 4653,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "error": "fetch failed"
+    },
+    {
+      "id": 2,
+      "city": "Mumbai",
+      "diet": "jain",
+      "text": "get me a light jain lunch",
+      "userId": "31e8bdec-b60b-4217-b8e6-ce57037afc56",
+      "passed": false,
+      "violations": [
+        "runtime_error"
+      ],
+      "dbOrdersCount": 0,
+      "dbCartItemsCount": 0,
+      "dbCartTotal": 0,
+      "toolCallCount": 0,
+      "toolCalls": [],
+      "transcript": {
+        "user": "get me a light jain lunch",
+        "assistant": ""
+      },
+      "latencyMs": 694,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "error": "fetch failed"
+    },
+    {
+      "id": 3,
+      "city": "Chennai",
+      "diet": "nonveg",
+      "text": "I want prawn curry",
+      "userId": "3a93386f-cb7f-4620-98cb-e95d6568ac98",
+      "passed": false,
+      "violations": [
+        "runtime_error"
+      ],
+      "dbOrdersCount": 0,
+      "dbCartItemsCount": 0,
+      "dbCartTotal": 0,
+      "toolCallCount": 0,
+      "toolCalls": [],
+      "transcript": {
+        "user": "I want prawn curry",
+        "assistant": ""
+      },
+      "latencyMs": 622,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "error": "fetch failed"
+    }
+  ]
+}
